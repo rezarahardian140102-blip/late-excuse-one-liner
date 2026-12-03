@@ -1,3 +1,9 @@
+"""Write one meeting-lateness excuse to the configured output directory.
+The chosen line escalates a station flash mob into an absurd public office.
+Its final platform-three twist supplies concrete detail and avoids stock excuses.
+A spoken opening keeps the explanation natural within a single sentence.
+"""
+
 import os
 
 
